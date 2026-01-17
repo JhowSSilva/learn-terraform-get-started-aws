@@ -1,0 +1,42 @@
+LINKEDIN_POST.md
+
+# Terraform files com informações sensíveis
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Variáveis com secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Diretórios do Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Overrides locais
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Arquivos de credenciais e secrets
+.env
+.env.local
+*.pem
+*.key
+credentials
+~/.aws/credentials
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+
+# Outputs locais
+crash.log
+crash.*.log
